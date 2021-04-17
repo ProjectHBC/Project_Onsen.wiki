@@ -11,10 +11,10 @@ Hegadelさん企画の温泉クラフト専用データパックです。
 
 ## Menu
 ### 1. function
-* [item](https://github.com/iruru1111/Project_Onsen/wiki/_new#item) - onsen:item\<ITEM>で指定したアイテムを入手します。
-* [command(cmd)](https://github.com/iruru1111/Project_Onsen/wiki/_new#commandcmd) - onsen:cmd/\<COMMAND>で指定したコマンドを実行します。
-* [system(sys)](https://github.com/iruru1111/Project_Onsen/wiki/_new#systemsys) - onsen:sys/\<SYSTEM>で指定した内部コマンドを実行します。
-* [config](https://github.com/iruru1111/Project_Onsen/wiki/_new#config) - onsen:config/\<CONFIG>で指定した設定を変更します。
+* [item](https://github.com/iruru1111/Project_Onsen/wiki/Project-Onsen#%E3%80%87-item) - onsen:item\<ITEM>で指定したアイテムを入手します。
+* [command(cmd)](https://github.com/iruru1111/Project_Onsen/wiki/Project-Onsen#%E3%80%87-commandcmd) - onsen:cmd/\<COMMAND>で指定したコマンドを実行します。
+* [system(sys)](https://github.com/iruru1111/Project_Onsen/wiki/Project-Onsen#%E3%80%87-systemsys) - onsen:sys/\<SYSTEM>で指定した内部コマンドを実行します。
+* [config](https://github.com/iruru1111/Project_Onsen/wiki/Project-Onsen#%E3%80%87-config) - onsen:config/\<CONFIG>で指定した設定を変更します。
 
 ### 2. recipe
 * 現在製作中の目次です。
