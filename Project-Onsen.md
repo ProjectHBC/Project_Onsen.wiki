@@ -9,7 +9,7 @@ Hegadelさん企画の温泉クラフト専用データパックです。
 
 詳しくは[こちら](https://github.com/iruru1111/Project_Onsen/blob/master/README.md#project-onsen)
 
-## Menu
+## Contents
 ### 1. function
 * [item](https://github.com/iruru1111/Project_Onsen/wiki/Project-Onsen#%E3%80%87-item) - onsen:item\<ITEM>で指定したアイテムを入手します。
 * [command(cmd)](https://github.com/iruru1111/Project_Onsen/wiki/Project-Onsen#%E3%80%87-commandcmd) - onsen:cmd/\<COMMAND>で指定したコマンドを実行します。
@@ -21,7 +21,7 @@ Hegadelさん企画の温泉クラフト専用データパックです。
 
 ***
 
-## Function
+## Functions
 
 ### 〇 item
 * 現在製作中の記事です。
@@ -37,7 +37,7 @@ Hegadelさん企画の温泉クラフト専用データパックです。
 
 ***
 
-## Recipe
+## Recipes
 
 ### 〇 item_name
 * none
